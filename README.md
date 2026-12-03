@@ -1,7 +1,7 @@
 Crypto Dashboard: Power BI Report on the 25 Largest Cryptocurrencies
 An interactive Power BI report to track and compare the price, market capitalization and trading volume of the 25 largest cryptocurrencies, in 9 different currencies, with an investment simulator built with DAX.
 Live report (Power BI) | Download the .pbix
-![Home page](images/01-Home.png)
+(01-Home.png)
 ---
 Business Problem
 Crypto markets move fast, and prices, market cap and volume are usually looked at in isolation and in a single currency. This dashboard answers questions such as:
@@ -12,7 +12,7 @@ What would have happened if I had invested a given amount in a given asset X mon
 Report Overview
 Overview page
 Time series of price, market capitalization and volume for the selected cryptocurrencies, a ranking of current prices, and a "what if I had invested..." simulator.
-![Overview page](images/02-overview.png)
+(02-overview.png)
 Key features:
 Slicers for date range, cryptocurrency and display currency, applied across all visuals.
 Investment simulator: choose an amount, an asset, a period (days, months or years) and a currency. The report returns the current value of the investment, the effective annual return and the gross return.
@@ -20,14 +20,14 @@ Area charts for price, market cap and volume over time.
 Ranking bar chart of cryptocurrencies by current price in the selected currency.
 Market Capitalization and Volume page
 Compares how market cap and volume are distributed among the assets in the selected time window.
-![Market Cap and Volume page](images/03-market-cap-volume.png)
+(03-market-cap-volume.png)
 Key features:
 Treemaps showing market cap share and volume share.
 Rankings by current market capitalization and by current volume, in the selected currency.
 Makes visible the difference between size and activity: for example, stablecoins such as USDT lead in trading volume, while Bitcoin leads in market cap.
 Legend page
 Reference tables for cryptocurrency symbols and names, and for currency symbols and names, with slicers to search them.
-![Legend page](images/04-legend.png)
+(04-legend.png)
 Dataset
 Sources: CoinGecko API for cryptocurrency data and Frankfurter for fiat currency exchange rates.
 Coverage: 25 cryptocurrencies and 9 currencies (AUD, BRL, CAD, CHF, EUR, GBP, JPY, MXN, USD). Daily data from 2010 to present (start date varies by asset).
